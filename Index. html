@@ -1,1 +1,1200 @@
 
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Dose — CBSE, State Boards & All Indian Languages</title>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --soft: #eef2ff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+      --ok: #15803d;
+      --err: #b91c1c;
+      --radius: 14px;
+      --shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+      --maxw: 1240px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gujarati", "Noto Sans Gurmukhi", "Noto Sans Oriya", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .topbar {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--primary);
+      cursor: pointer;
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+    }
+
+    .selectors {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .seg {
+      display: inline-flex;
+      background: var(--soft);
+      padding: 3px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+    }
+
+    .seg button {
+      border: none;
+      background: transparent;
+      padding: 0.4rem 0.75rem;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .seg button.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    select {
+      padding: 0.45rem 0.7rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      max-width: 240px;
+    }
+
+    .menu-btn {
+      display: none;
+      border: 1px solid var(--border);
+      background: var(--soft);
+      border-radius: 8px;
+      padding: 0.4rem 0.65rem;
+      font-size: 1.05rem;
+      cursor: pointer;
+    }
+
+    nav {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 1.25rem 0.65rem;
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      border: none;
+      background: transparent;
+      padding: 0.45rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .nav-btn:hover { background: var(--soft); color: var(--text); }
+    .nav-btn.active { background: var(--soft); color: var(--primary); font-weight: 700; }
+
+    main {
+      max-width: var(--maxw);
+      width: 100%;
+      margin: 0 auto;
+      padding: 1.35rem 1.25rem 2.5rem;
+      flex: 1;
+    }
+
+    .sec { display: none; }
+    .sec.active { display: block; animation: fade 0.2s ease; }
+
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a, #1d4ed8 55%, #0f766e);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-bottom: 1.3rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .hero h1 { font-size: clamp(1.3rem, 2.8vw, 1.9rem); margin-bottom: 0.35rem; }
+    .hero p { opacity: 0.94; max-width: 680px; font-size: 0.93rem; }
+
+    .btn {
+      border: none;
+      border-radius: 9px;
+      padding: 0.58rem 1rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-light { background: #fff; color: var(--primary); }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-k { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+    .stat-v { font-size: 1.35rem; font-weight: 800; margin-top: 0.2rem; }
+
+    .head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .head-row h2 { font-size: 1.25rem; }
+    .head-row p { font-size: 0.88rem; color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--primary);
+      width: fit-content;
+    }
+
+    .badge.teal { background: #ccfbf1; color: var(--accent); }
+    .card h3 { font-size: 1.03rem; margin-top: 0.35rem; }
+    .card p { font-size: 0.88rem; color: var(--muted); }
+
+    .filters {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .reader {
+      display: none;
+      background: var(--card);
+      border: 1.5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      margin-top: 1.1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .reader.open { display: block; }
+    .reader-text { margin-top: 0.75rem; white-space: pre-line; font-size: 0.93rem; }
+
+    .q-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 0.9rem;
+    }
+
+    .opts { display: grid; gap: 0.55rem; margin-top: 0.75rem; }
+
+    .opt {
+      width: 100%;
+      text-align: left;
+      padding: 0.68rem 0.9rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.89rem;
+      cursor: pointer;
+    }
+
+    .opt:hover:not(:disabled) { border-color: var(--primary); background: var(--soft); }
+    .opt.ok { background: #dcfce7; border-color: var(--ok); color: #14532d; }
+    .opt.err { background: #fee2e2; border-color: var(--err); color: #7f1d1d; }
+
+    .exp {
+      display: none;
+      margin-top: 0.7rem;
+      padding: 0.7rem 0.85rem;
+      border-radius: 8px;
+      background: var(--soft);
+      font-size: 0.87rem;
+    }
+
+    .exp.show { display: block; }
+
+    .test-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    .timer {
+      background: #fef3c7;
+      color: #92400e;
+      padding: 0.3rem 0.65rem;
+      border-radius: 7px;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+
+    .res-box {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      margin-top: 1rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .res-box.show { display: block; }
+
+    footer {
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 860px) {
+      .menu-btn { display: inline-block; }
+      nav {
+        display: none;
+        flex-direction: column;
+        padding-bottom: 0.75rem;
+      }
+      nav.open { display: flex; }
+      select { max-width: 100%; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="brand" onclick="go('dashboard')" role="button" tabindex="0">
+        <div class="logo">SD</div>
+        <span>Study Dose</span>
+      </div>
+
+      <div class="selectors">
+        <div class="seg" role="group" aria-label="Class">
+          <button id="cls9Btn" class="active" onclick="changeClass('9')">Class 9</button>
+          <button id="cls10Btn" onclick="changeClass('10')">Class 10</button>
+        </div>
+
+        <select id="boardSelect" aria-label="Select Board" onchange="changeBoard(this.value)"></select>
+        <select id="langSelect" aria-label="Select Language" onchange="changeLang(this.value)"></select>
+      </div>
+
+      <button class="menu-btn" onclick="toggleNav()" aria-label="Menu">☰</button>
+    </div>
+
+    <nav id="mainNav">
+      <button class="nav-btn active" data-tab="dashboard" onclick="go('dashboard')">Dashboard</button>
+      <button class="nav-btn" data-tab="notes" onclick="go('notes')">Notes</button>
+      <button class="nav-btn" data-tab="mcq" onclick="go('mcq')">MCQ</button>
+      <button class="nav-btn" data-tab="quiz" onclick="go('quiz')">Quiz</button>
+      <button class="nav-btn" data-tab="mock" onclick="go('mock')">Mock Test</button>
+      <button class="nav-btn" data-tab="pyq" onclick="go('pyq')">Previous Year Papers</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- DASHBOARD -->
+    <section id="sec-dashboard" class="sec active">
+      <div class="hero">
+        <div>
+          <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;margin-bottom:0.4rem;">
+            <span id="ctxLine">Class 9 • CBSE • Hindi</span>
+          </span>
+          <h1 id="heroHeading">Study Dose Education Dashboard</h1>
+          <p id="heroSub">
+            CBSE aur sabhi State Boards ke saath 22 Scheduled Languages + English ka support. Notes, MCQ, Quiz, Mock Test aur Previous Year Papers ek hi jagah.
+          </p>
+        </div>
+        <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+          <button class="btn btn-light" onclick="go('notes')">Notes</button>
+          <button class="btn btn-accent" onclick="go('quiz')">Start Quiz</button>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-k">Active Class</div>
+          <div class="stat-v" id="stClass">Class 9</div>
+        </div>
+        <div class="stat">
+          <div class="stat-k">Selected Board</div>
+          <div class="stat-v" id="stBoard" style="font-size:1.05rem;">CBSE</div>
+        </div>
+        <div class="stat">
+          <div class="stat-k">Selected Language</div>
+          <div class="stat-v" id="stLang" style="font-size:1.05rem;">Hindi</div>
+        </div>
+        <div class="stat">
+          <div class="stat-k">Best Score</div>
+          <div class="stat-v" id="stBest">0%</div>
+        </div>
+      </div>
+
+      <div class="head-row">
+        <div>
+          <h2>Study Modules</h2>
+          <p>Kisi bhi section ko open karein</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div>
+            <span class="badge">Revision</span>
+            <h3>Notes</h3>
+            <p>Chapter summaries, formulas aur key points.</p>
+          </div>
+          <button class="btn btn-primary" onclick="go('notes')">Open Notes</button>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="badge teal">Practice</span>
+            <h3>MCQ</h3>
+            <p>Subject-wise multiple choice questions with explanation.</p>
+          </div>
+          <button class="btn btn-primary" onclick="go('mcq')">Practice MCQ</button>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="badge">Timed</span>
+            <h3>Quiz</h3>
+            <p>Timer ke saath quick assessment aur score tracking.</p>
+          </div>
+          <button class="btn btn-primary" onclick="go('quiz')">Take Quiz</button>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="badge teal">Exam Prep</span>
+            <h3>Mock Test</h3>
+            <p>Full-length practice test aur performance summary.</p>
+          </div>
+          <button class="btn btn-primary" onclick="go('mock')">Start Mock</button>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="badge">Archive</span>
+            <h3>Previous Year Papers</h3>
+            <p>Past exam sets, marks scheme aur important questions.</p>
+          </div>
+          <button class="btn btn-primary" onclick="go('pyq')">View Papers</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTES -->
+    <section id="sec-notes" class="sec">
+      <div class="head-row">
+        <div>
+          <h2>Notes — <span class="ctx-span"></span></h2>
+          <p>Subject filter chunein aur note padhein</p>
+        </div>
+      </div>
+      <div class="filters" id="noteFilters"></div>
+      <div class="grid" id="noteGrid"></div>
+      <div class="reader" id="noteReader">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+          <div>
+            <span class="badge" id="noteReaderSub"></span>
+            <h3 id="noteReaderTitle" style="margin-top:0.3rem;"></h3>
+          </div>
+          <button class="btn btn-outline" onclick="closeReader('noteReader')">Close</button>
+        </div>
+        <div class="reader-text" id="noteReaderBody"></div>
+      </div>
+    </section>
+
+    <!-- MCQ -->
+    <section id="sec-mcq" class="sec">
+      <div class="head-row">
+        <div>
+          <h2>MCQ — <span class="ctx-span"></span></h2>
+          <p>Option click karke answer aur explanation dekhein</p>
+        </div>
+      </div>
+      <div class="filters" id="mcqFilters"></div>
+      <div id="mcqList"></div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="sec-quiz" class="sec">
+      <div class="head-row">
+        <div>
+          <h2>Quiz — <span class="ctx-span"></span></h2>
+          <p>Timed quiz attempt karein aur submit dabayein</p>
+        </div>
+        <button class="btn btn-outline" onclick="initQuiz(false)">Reset Quiz</button>
+      </div>
+      <div class="test-bar">
+        <div><strong>Mode:</strong> Timed Quiz</div>
+        <div class="timer" id="quizTimer">03:00</div>
+        <div><strong>Score:</strong> <span id="quizScore">0</span> / <span id="quizTotal">0</span></div>
+      </div>
+      <div id="quizQuestions"></div>
+      <button class="btn btn-primary" onclick="finishTest('quiz')">Submit Quiz</button>
+      <div class="res-box" id="quizResult"></div>
+    </section>
+
+    <!-- MOCK TEST -->
+    <section id="sec-mock" class="sec">
+      <div class="head-row">
+        <div>
+          <h2>Mock Test — <span class="ctx-span"></span></h2>
+          <p>Exam practice mock test</p>
+        </div>
+        <button class="btn btn-outline" onclick="initMock(false)">Reset Mock</button>
+      </div>
+      <div class="test-bar">
+        <div><strong>Mode:</strong> Practice Mock</div>
+        <div class="timer" id="mockTimer">05:00</div>
+        <div><strong>Score:</strong> <span id="mockScore">0</span> / <span id="mockTotal">0</span></div>
+      </div>
+      <div id="mockQuestions"></div>
+      <button class="btn btn-accent" onclick="finishTest('mock')">Submit Mock Test</button>
+      <div class="res-box" id="mockResult"></div>
+    </section>
+
+    <!-- PREVIOUS YEAR PAPERS -->
+    <section id="sec-pyq" class="sec">
+      <div class="head-row">
+        <div>
+          <h2>Previous Year Papers — <span class="ctx-span"></span></h2>
+          <p>Previous year paper sets aur sample questions</p>
+        </div>
+      </div>
+      <div class="grid" id="pyqGrid"></div>
+      <div class="reader" id="pyqReader">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+          <div>
+            <span class="badge teal" id="pyqReaderMeta"></span>
+            <h3 id="pyqReaderTitle" style="margin-top:0.3rem;"></h3>
+          </div>
+          <button class="btn btn-outline" onclick="closeReader('pyqReader')">Close</button>
+        </div>
+        <div class="reader-text" id="pyqReaderBody"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Study Dose • CBSE, State Boards & Indian Languages Portal • GitHub Pages Ready
+  </footer>
+
+  <script>
+    const BOARDS = [
+      "CBSE (Central Board of Secondary Education)",
+      "CISCE (ICSE / ISC)",
+      "NIOS (National Institute of Open Schooling)",
+      "Andhra Pradesh (BSEAP / BIEAP)",
+      "Arunachal Pradesh",
+      "Assam (SEBA / AHSEC)",
+      "Bihar (BSEB)",
+      "Chhattisgarh (CGBSE)",
+      "Delhi (DBSE)",
+      "Goa (GBSHSE)",
+      "Gujarat (GSEB)",
+      "Haryana (HBSE)",
+      "Himachal Pradesh (HPBOSE)",
+      "Jammu & Kashmir (JKBOSE)",
+      "Jharkhand (JAC)",
+      "Karnataka (KSEEB / Karnataka 2nd PUC)",
+      "Kerala (KBPE / DHSE)",
+      "Madhya Pradesh (MPBSE)",
+      "Maharashtra (MSBSHSE)",
+      "Manipur (BOSEM / COHSEM)",
+      "Meghalaya (MBOSE)",
+      "Mizoram (MBSE)",
+      "Nagaland (NBSE)",
+      "Odisha (BSE Odisha / CHSE)",
+      "Punjab (PSEB)",
+      "Rajasthan (RBSE)",
+      "Sikkim",
+      "Tamil Nadu (DGE Tamil Nadu)",
+      "Telangana (BSE Telangana / TSBIE)",
+      "Tripura (TBSE)",
+      "Uttar Pradesh (UPMSP)",
+      "Uttarakhand (UBSE)",
+      "West Bengal (WBBSE / WBCHSE)"
+    ];
+
+    // 22 Eighth Schedule Languages + English
+    const LANGUAGES = [
+      { code: "hi", name: "Hindi (हिन्दी)" },
+      { code: "en", name: "English" },
+      { code: "as", name: "Assamese (অসমীয়া)" },
+      { code: "bn", name: "Bengali (বাংলা)" },
+      { code: "brx", name: "Bodo (बड़ो)" },
+      { code: "doi", name: "Dogri (डोगरी)" },
+      { code: "gu", name: "Gujarati (ગુજરાતી)" },
+      { code: "kn", name: "Kannada (ಕನ್ನಡ)" },
+      { code: "ks", name: "Kashmiri (कॉशुर / كٲشُر)" },
+      { code: "kok", name: "Konkani (कोंकणी)" },
+      { code: "mai", name: "Maithili (मैथिली)" },
+      { code: "ml", name: "Malayalam (മലയാളം)" },
+      { code: "mni", name: "Manipuri / Meitei (মৈতৈলোন্)" },
+      { code: "mr", name: "Marathi (मराठी)" },
+      { code: "ne", name: "Nepali (नेपाली)" },
+      { code: "or", name: "Odia (ଓଡ଼ିଆ)" },
+      { code: "pa", name: "Punjabi (ਪੰਜਾਬੀ)" },
+      { code: "sa", name: "Sanskrit (संस्कृतम्)" },
+      { code: "sat", name: "Santali (ᱥᱟᱱᱛᱟᱲᱤ)" },
+      { code: "sd", name: "Sindhi (सिन्धी / سنڌي)" },
+      { code: "ta", name: "Tamil (தமிழ்)" },
+      { code: "te", name: "Telugu (తెలుగు)" },
+      { code: "ur", name: "Urdu (اردو)" }
+    ];
+
+    const CONTENT = {
+      "9": {
+        notes: [
+          {
+            id: "c9n1",
+            subject: "Science",
+            title: "Motion & Laws of Motion (गति और गति के नियम)",
+            summary: "Distance vs displacement, velocity, acceleration aur Newton ke laws.",
+            body:
+              "• Distance total path length hoti hai; displacement shortest straight-line distance.\n" +
+              "• Acceleration: a = (v - u) / t\n" +
+              "• Equations: v = u + at | s = ut + 1/2at^2 | v^2 - u^2 = 2as\n" +
+              "• Newton's 2nd Law: F = m * a"
+          },
+          {
+            id: "c9n2",
+            subject: "Mathematics",
+            title: "Number System & Polynomials",
+            summary: "Rational/irrational numbers, laws of exponents aur algebraic identities.",
+            body:
+              "• (x + y)^2 = x^2 + 2xy + y^2\n" +
+              "• (x - y)^2 = x^2 - 2xy + y^2\n" +
+              "• x^2 - y^2 = (x - y)(x + y)\n" +
+              "• Remainder & Factor Theorem se polynomial factors nikaale jaate hain."
+          },
+          {
+            id: "c9n3",
+            subject: "Social Science",
+            title: "Constitutional Design & Democracy",
+            summary: "Democratic elections, rule of law aur constitutional values.",
+            body:
+              "• Democracy mein final decision-making power elected representatives ke paas hoti hai.\n" +
+              "• Constitution citizens ke rights aur government ki powers ko define karta hai."
+          }
+        ],
+        mcqs: [
+          {
+            id: "c9m1",
+            subject: "Science",
+            q: "SI unit of acceleration kya hai?",
+            options: ["m/s", "m/s^2", "N", "J"],
+            ans: 1,
+            exp: "Acceleration rate of change of velocity hai, isliye iska SI unit m/s^2 hota hai."
+          },
+          {
+            id: "c9m2",
+            subject: "Mathematics",
+            q: "Agar p(x) = x^2 - 3x + 2 ho, to p(2) ka maan kya hoga?",
+            options: ["0", "2", "4", "6"],
+            ans: 0,
+            exp: "p(2) = (2)^2 - 3(2) + 2 = 4 - 6 + 2 = 0."
+          },
+          {
+            id: "c9m3",
+            subject: "Social Science",
+            q: "Constitution ke mukhya kaaryon mein se ek kya hai?",
+            options: ["Government powers ko simit karna", "Election cancel karna", "Courts band karna", "Tax hatana"],
+            ans: 0,
+            exp: "Constitution government ki shaktiyon par seema tay karta hai aur adhikaron ki raksha karta hai."
+          }
+        ],
+        pyqs: [
+          {
+            id: "c9p1",
+            year: "2024 Annual Set-1",
+            subject: "Science",
+            meta: "80 Marks • 3 Hours",
+            summary: "Physics, Chemistry aur Biology ke short aur long questions.",
+            body:
+              "1. Uniform aur non-uniform motion mein antar likhein. (2 Marks)\n" +
+              "2. Evaporation cooling kaise paida karta hai? (3 Marks)\n" +
+              "3. Mitochondria ko cell ka powerhouse kyun kehte hain? (3 Marks)"
+          },
+          {
+            id: "c9p2",
+            year: "2024 Annual Set-2",
+            subject: "Mathematics",
+            meta: "80 Marks • 3 Hours",
+            summary: "Algebra, Lines & Angles aur Triangles ke exam questions.",
+            body:
+              "1. Rationalize the denominator of 1 / (sqrt(5) + sqrt(2)). (2 Marks)\n" +
+              "2. Factorize: 4x^2 + 9y^2 + 16z^2 + 12xy - 24yz - 16xz. (4 Marks)"
+          }
+        ]
+      },
+      "10": {
+        notes: [
+          {
+            id: "c10n1",
+            subject: "Science",
+            title: "Chemical Reactions, Light & Electricity",
+            summary: "Balanced equations, lens/mirror formula aur Ohm's Law.",
+            body:
+              "• Combination, Decomposition, Displacement aur Redox reactions.\n" +
+              "• Lens Formula: 1/f = 1/v - 1/u | Power P = 1/f (f in meters)\n" +
+              "• Ohm's Law: V = I * R (at constant temperature)"
+          },
+          {
+            id: "c10n2",
+            subject: "Mathematics",
+            title: "Quadratic Equations, AP & Trigonometry",
+            summary: "Discriminant D, nth term of AP aur basic trigonometric ratios.",
+            body:
+              "• Discriminant D = b^2 - 4ac for ax^2 + bx + c = 0.\n" +
+              "• AP nth term: a_n = a + (n - 1)d\n" +
+              "• sin^2(theta) + cos^2(theta) = 1"
+          },
+          {
+            id: "c10n3",
+            subject: "Social Science",
+            title: "Power Sharing, Federalism & Sectors of Economy",
+            summary: "Federal structure aur primary, secondary, tertiary sectors.",
+            body:
+              "• Federalism mein central aur state governments ke beech powers ka distribution hota hai.\n" +
+              "• Economy ke three sectors: Primary, Secondary aur Tertiary."
+          }
+        ],
+        mcqs: [
+          {
+            id: "c10m1",
+            subject: "Science",
+            q: "Ohm's law ke anusaar V aur I ka graph kaisa hota hai?",
+            options: ["Straight line passing through origin", "Parabola", "Circle", "Hyperbola"],
+            ans: 0,
+            exp: "Constant temperature par V proportional to I hota hai, isliye graph seedhi rekha (straight line) banta hai."
+          },
+          {
+            id: "c10m2",
+            subject: "Mathematics",
+            q: "AP 2, 6, 10, 14... ka 10th term kya hoga?",
+            options: ["36", "38", "40", "42"],
+            ans: 1,
+            exp: "a = 2, d = 4 => a_10 = 2 + (10 - 1)*4 = 2 + 36 = 38."
+          },
+          {
+            id: "c10m3",
+            subject: "Social Science",
+            q: "Banking aur transport kis sector mein aate hain?",
+            options: ["Primary", "Secondary", "Tertiary", "Quaternary"],
+            ans: 2,
+            exp: "Banking, transport aur communication service/tertiary sector ke hisse hain."
+          }
+        ],
+        pyqs: [
+          {
+            id: "c10p1",
+            year: "2025 Board Set-1",
+            subject: "Science",
+            meta: "80 Marks • 3 Hours",
+            summary: "Board exam pattern ke important numerical aur theory questions.",
+            body:
+              "1. Concave mirror ke do uses likhein. (2 Marks)\n" +
+              "2. Series aur parallel combination of resistors mein antar batayein. (3 Marks)\n" +
+              "3. Respiration aur photosynthesis mein mukhya farak likhein. (5 Marks)"
+          },
+          {
+            id: "c10p2",
+            year: "2025 Board Set-2",
+            subject: "Mathematics",
+            meta: "80 Marks • 3 Hours",
+            summary: "Quadratic formula, Arithmetic Progression aur Statistics questions.",
+            body:
+              "1. Find the nature of roots of 2x^2 - 4x + 3 = 0. (2 Marks)\n" +
+              "2. Find the sum of first 15 multiples of 8. (3 Marks)"
+          }
+        ]
+      }
+    };
+
+    const app = {
+      cls: "9",
+      board: BOARDS[0],
+      lang: LANGUAGES[0],
+      tab: "dashboard",
+      noteSub: "All",
+      mcqSub: "All",
+      mcqPick: {},
+      quizPick: {},
+      quizDone: false,
+      quizSec: 180,
+      quizTimer: null,
+      mockPick: {},
+      mockDone: false,
+      mockSec: 300,
+      mockTimer: null,
+      best: 0
+    };
+
+    function populateDropdowns() {
+      const bSel = document.getElementById("boardSelect");
+      bSel.innerHTML = BOARDS.map((b) => `<option value="${b}">${b}</option>`).join("");
+      bSel.value = app.board;
+
+      const lSel = document.getElementById("langSelect");
+      lSel.innerHTML = LANGUAGES.map((l) => `<option value="${l.code}">${l.name}</option>`).join("");
+      lSel.value = app.lang.code;
+    }
+
+    function ctxText() {
+      return `Class ${app.cls} • ${app.board} • ${app.lang.name}`;
+    }
+
+    function changeClass(c) {
+      app.cls = c;
+      app.noteSub = "All";
+      app.mcqSub = "All";
+      app.mcqPick = {};
+      document.getElementById("cls9Btn").classList.toggle("active", c === "9");
+      document.getElementById("cls10Btn").classList.toggle("active", c === "10");
+      closeReader("noteReader");
+      closeReader("pyqReader");
+      renderAll();
+    }
+
+    function changeBoard(b) {
+      app.board = b;
+      renderAll();
+    }
+
+    function changeLang(code) {
+      const found = LANGUAGES.find((l) => l.code === code);
+      if (found) app.lang = found;
+      renderAll();
+    }
+
+    function go(tab) {
+      app.tab = tab;
+      document.querySelectorAll(".sec").forEach((s) => s.classList.toggle("active", s.id === "sec-" + tab));
+      document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
+      document.getElementById("mainNav").classList.remove("open");
+
+      if (tab === "quiz" && !app.quizTimer && !app.quizDone) initQuiz(true);
+      if (tab === "mock" && !app.mockTimer && !app.mockDone) initMock(true);
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleNav() {
+      document.getElementById("mainNav").classList.toggle("open");
+    }
+
+    function renderDashboard() {
+      document.getElementById("ctxLine").textContent = ctxText();
+      document.getElementById("heroHeading").textContent = `Study Dose — Class ${app.cls} Dashboard`;
+      document.getElementById("heroSub").textContent =
+        `Selected Board: ${app.board} | Selected Language: ${app.lang.name}. Sabhi 22 Scheduled Languages + English aur CBSE/State Boards ke saath taiyari karein.`;
+      document.getElementById("stClass").textContent = "Class " + app.cls;
+      document.getElementById("stBoard").textContent = app.board.split("(")[0].trim();
+      document.getElementById("stLang").textContent = app.lang.name.split("(")[0].trim();
+      document.getElementById("stBest").textContent = app.best + "%";
+      document.querySelectorAll(".ctx-span").forEach((el) => (el.textContent = ctxText()));
+    }
+
+    function renderNotes() {
+      const items = CONTENT[app.cls].notes;
+      const subs = ["All", ...new Set(items.map((x) => x.subject))];
+      document.getElementById("noteFilters").innerHTML = subs
+        .map((s) => `<button class="chip ${app.noteSub === s ? "active" : ""}" onclick="setNoteSub('${s}')">${s}</button>`)
+        .join("");
+
+      const list = app.noteSub === "All" ? items : items.filter((x) => x.subject === app.noteSub);
+      document.getElementById("noteGrid").innerHTML = list
+        .map(
+          (n) => `
+          <div class="card">
+            <div>
+              <span class="badge">${n.subject} • ${app.lang.name.split(" ")[0]}</span>
+              <h3>${n.title}</h3>
+              <p>${n.summary}</p>
+            </div>
+            <button class="btn btn-primary" onclick="openNote('${n.id}')">Read Note</button>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    function setNoteSub(s) {
+      app.noteSub = s;
+      renderNotes();
+    }
+
+    function openNote(id) {
+      const n = CONTENT[app.cls].notes.find((x) => x.id === id);
+      if (!n) return;
+      document.getElementById("noteReaderSub").textContent = `${n.subject} • ${ctxText()}`;
+      document.getElementById("noteReaderTitle").textContent = n.title;
+      document.getElementById("noteReaderBody").textContent = n.body;
+      const r = document.getElementById("noteReader");
+      r.classList.add("open");
+      r.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function closeReader(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function renderMcqs() {
+      const items = CONTENT[app.cls].mcqs;
+      const subs = ["All", ...new Set(items.map((x) => x.subject))];
+      document.getElementById("mcqFilters").innerHTML = subs
+        .map((s) => `<button class="chip ${app.mcqSub === s ? "active" : ""}" onclick="setMcqSub('${s}')">${s}</button>`)
+        .join("");
+
+      const list = app.mcqSub === "All" ? items : items.filter((x) => x.subject === app.mcqSub);
+      document.getElementById("mcqList").innerHTML = list
+        .map((q, i) => {
+          const picked = app.mcqPick[q.id];
+          const done = typeof picked === "number";
+          return `
+            <div class="q-box">
+              <span class="badge teal">${q.subject}</span>
+              <h3 style="margin-top:0.35rem;font-size:1rem;">Q${i + 1}. ${q.q}</h3>
+              <div class="opts">
+                ${q.options
+                  .map((op, idx) => {
+                    let cls = "opt";
+                    if (done) {
+                      if (idx === q.ans) cls += " ok";
+                      else if (idx === picked) cls += " err";
+                    }
+                    return `<button class="${cls}" ${done ? "disabled" : ""} onclick="pickMcq('${q.id}', ${idx})">${op}</button>`;
+                  })
+                  .join("")}
+              </div>
+              <div class="exp ${done ? "show" : ""}"><strong>Explanation:</strong> ${q.exp}</div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function setMcqSub(s) {
+      app.mcqSub = s;
+      renderMcqs();
+    }
+
+    function pickMcq(id, idx) {
+      app.mcqPick[id] = idx;
+      renderMcqs();
+    }
+
+    function fmt(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, "0");
+      const s = String(sec % 60).padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    function renderTest(type) {
+      const qs = CONTENT[app.cls].mcqs;
+      const isQuiz = type === "quiz";
+      const pickMap = isQuiz ? app.quizPick : app.mockPick;
+      const done = isQuiz ? app.quizDone : app.mockDone;
+      const target = document.getElementById(isQuiz ? "quizQuestions" : "mockQuestions");
+
+      target.innerHTML = qs
+        .map((q, i) => {
+          const sel = pickMap[q.id];
+          return `
+            <div class="q-box">
+              <span class="badge">${q.subject}</span>
+              <h3 style="margin-top:0.35rem;font-size:1rem;">${i + 1}. ${q.q}</h3>
+              <div class="opts">
+                ${q.options
+                  .map((op, idx) => {
+                    let cls = "opt";
+                    if (done) {
+                      if (idx === q.ans) cls += " ok";
+                      else if (idx === sel) cls += " err";
+                    } else if (sel === idx) {
+                      cls += " ok";
+                    }
+                    return `<button class="${cls}" ${done ? "disabled" : ""} onclick="pickTest('${type}', '${q.id}', ${idx})">${op}</button>`;
+                  })
+                  .join("")}
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      updateTestScore(type);
+    }
+
+    function pickTest(type, qid, idx) {
+      if (type === "quiz") {
+        if (app.quizDone) return;
+        app.quizPick[qid] = idx;
+        renderTest("quiz");
+      } else {
+        if (app.mockDone) return;
+        app.mockPick[qid] = idx;
+        renderTest("mock");
+      }
+    }
+
+    function updateTestScore(type) {
+      const qs = CONTENT[app.cls].mcqs;
+      const map = type === "quiz" ? app.quizPick : app.mockPick;
+      let sc = 0;
+      qs.forEach((q) => { if (map[q.id] === q.ans) sc++; });
+      if (type === "quiz") {
+        document.getElementById("quizScore").textContent = sc;
+        document.getElementById("quizTotal").textContent = qs.length;
+      } else {
+        document.getElementById("mockScore").textContent = sc;
+        document.getElementById("mockTotal").textContent = qs.length;
+      }
+    }
+
+    function initQuiz(keep) {
+      if (keep && app.quizTimer) return;
+      clearInterval(app.quizTimer);
+      app.quizPick = {};
+      app.quizDone = false;
+      app.quizSec = 180;
+      document.getElementById("quizResult").classList.remove("show");
+      document.getElementById("quizTimer").textContent = fmt(app.quizSec);
+      renderTest("quiz");
+      app.quizTimer = setInterval(() => {
+        app.quizSec--;
+        document.getElementById("quizTimer").textContent = fmt(app.quizSec);
+        if (app.quizSec <= 0) finishTest("quiz");
+      }, 1000);
+    }
+
+    function initMock(keep) {
+      if (keep && app.mockTimer) return;
+      clearInterval(app.mockTimer);
+      app.mockPick = {};
+      app.mockDone = false;
+      app.mockSec = 300;
+      document.getElementById("mockResult").classList.remove("show");
+      document.getElementById("mockTimer").textContent = fmt(app.mockSec);
+      renderTest("mock");
+      app.mockTimer = setInterval(() => {
+        app.mockSec--;
+        document.getElementById("mockTimer").textContent = fmt(app.mockSec);
+        if (app.mockSec <= 0) finishTest("mock");
+      }, 1000);
+    }
+
+    function finishTest(type) {
+      const qs = CONTENT[app.cls].mcqs;
+      const isQuiz = type === "quiz";
+      const map = isQuiz ? app.quizPick : app.mockPick;
+
+      if (isQuiz) {
+        if (app.quizDone) return;
+        clearInterval(app.quizTimer);
+        app.quizTimer = null;
+        app.quizDone = true;
+        renderTest("quiz");
+      } else {
+        if (app.mockDone) return;
+        clearInterval(app.mockTimer);
+        app.mockTimer = null;
+        app.mockDone = true;
+        renderTest("mock");
+      }
+
+      let right = 0;
+      qs.forEach((q) => { if (map[q.id] === q.ans) right++; });
+      const pct = qs.length ? Math.round((right / qs.length) * 100) : 0;
+      if (pct > app.best) app.best = pct;
+      renderDashboard();
+
+      const box = document.getElementById(isQuiz ? "quizResult" : "mockResult");
+      box.innerHTML = `
+        <h3>${isQuiz ? "Quiz Result" : "Mock Test Result"}</h3>
+        <p style="margin-top:0.35rem;font-size:1.05rem;"><strong>Score: ${right} / ${qs.length} (${pct}%)</strong></p>
+        <p style="color:var(--muted);margin-top:0.25rem;">${ctxText()}</p>
+      `;
+      box.classList.add("show");
+    }
+
+    function renderPyqs() {
+      const papers = CONTENT[app.cls].pyqs;
+      document.getElementById("pyqGrid").innerHTML = papers
+        .map(
+          (p) => `
+          <div class="card">
+            <div>
+              <span class="badge teal">${p.year} • ${p.subject}</span>
+              <h3>${p.year} (${p.subject})</h3>
+              <p style="margin-bottom:0.25rem;"><strong>${p.meta}</strong></p>
+              <p>${p.summary}</p>
+            </div>
+            <button class="btn btn-primary" onclick="openPyq('${p.id}')">Open Paper</button>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    function openPyq(id) {
+      const p = CONTENT[app.cls].pyqs.find((x) => x.id === id);
+      if (!p) return;
+      document.getElementById("pyqReaderMeta").textContent = `${p.year} • ${p.meta} • ${ctxText()}`;
+      document.getElementById("pyqReaderTitle").textContent = `${p.year} — ${p.subject}`;
+      document.getElementById("pyqReaderBody").textContent = p.body;
+      const r = document.getElementById("pyqReader");
+      r.classList.add("open");
+      r.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function renderAll() {
+      renderDashboard();
+      renderNotes();
+      renderMcqs();
+      renderPyqs();
+      if (!app.quizDone) renderTest("quiz");
+      if (!app.mockDone) renderTest("mock");
+    }
+
+    populateDropdowns();
+    renderAll();
+  </script>
+</body>
+</html>
