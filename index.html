@@ -1,1 +1,1390 @@
 
+<!DOCTYPE html>
+<html lang="or">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="STUDY DOSE — ଓଡ଼ିଶା ମାଧ୍ୟମିକ ଶିକ୍ଷା ପରିଷଦ (BSE Odisha) Class 9 ଏବଂ Class 10 ପାଇଁ ଓଡ଼ିଆ ନୋଟ୍ସ, MCQ, କୁଇଜ୍, ମକ୍ ଟେଷ୍ଟ ଏବଂ ଷ୍ଟଡି ପ୍ଲାନର୍।" />
+  <title>STUDY DOSE — BSE Odisha Class 9 & 10</title>
+  <style>
+    :root {
+      --bg: #f5f7ff;
+      --surface: #ffffff;
+      --surface-2: #eef2ff;
+      --text: #111827;
+      --muted: #4b5563;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --purple: #7c3aed;
+      --purple-soft: #f3e8ff;
+      --blue-soft: #dbeafe;
+      --ok: #15803d;
+      --err: #b91c1c;
+      --border: #e5e7eb;
+      --radius: 14px;
+      --shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+      --maxw: 1220px;
+    }
+
+    body.dark {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #273549;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --primary: #3b82f6;
+      --primary-dark: #2563eb;
+      --purple: #a78bfa;
+      --purple-soft: rgba(167, 139, 250, 0.16);
+      --blue-soft: rgba(59, 130, 246, 0.18);
+      --border: #334155;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Noto Sans Oriya", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    button, input, select, textarea { font-family: inherit; }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--primary);
+      cursor: pointer;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--purple));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+    }
+
+    .class-toggle {
+      display: inline-flex;
+      background: var(--surface-2);
+      padding: 3px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .class-toggle button {
+      border: none;
+      background: transparent;
+      padding: 0.42rem 0.8rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .class-toggle button.active {
+      background: linear-gradient(135deg, var(--primary), var(--purple));
+      color: #fff;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 0.4rem 0.65rem;
+      font-size: 1.05rem;
+      cursor: pointer;
+    }
+
+    nav {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 1rem 0.65rem;
+      display: flex;
+      gap: 0.3rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      border: none;
+      background: transparent;
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .nav-btn:hover { background: var(--surface-2); color: var(--text); }
+    .nav-btn.active { background: var(--blue-soft); color: var(--primary); font-weight: 700; }
+
+    .search-bar-box {
+      max-width: var(--maxw);
+      width: 100%;
+      margin: 1rem auto 0;
+      padding: 0 1rem;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 0.7rem 1rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    main {
+      max-width: var(--maxw);
+      width: 100%;
+      margin: 0 auto;
+      padding: 1.1rem 1rem 2.5rem;
+      flex: 1;
+    }
+
+    .page { display: none; }
+    .page.active { display: block; }
+
+    .hero {
+      background: linear-gradient(135deg, #1d4ed8, #6d28d9);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .hero h1 { font-size: clamp(1.3rem, 2.8vw, 1.85rem); margin-bottom: 0.3rem; }
+    .hero p { opacity: 0.95; max-width: 680px; font-size: 0.95rem; }
+
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 0.58rem 0.95rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-purple { background: var(--purple); color: #fff; }
+    .btn-light { background: #fff; color: #1d4ed8; }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-label { font-size: 0.82rem; color: var(--muted); font-weight: 600; }
+    .stat-val { font-size: 1.35rem; font-weight: 800; margin-top: 0.2rem; }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .sec-head h2 { font-size: 1.25rem; }
+    .sec-head p { font-size: 0.9rem; color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--primary);
+      width: fit-content;
+    }
+
+    .tag.purple { background: var(--purple-soft); color: var(--purple); }
+    .card h3 { font-size: 1.05rem; margin-top: 0.35rem; }
+    .card p { font-size: 0.9rem; color: var(--muted); }
+
+    .filters {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 0.38rem 0.78rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .reader {
+      display: none;
+      background: var(--surface);
+      border: 1.5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 1.3rem;
+      margin-top: 1.1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .reader.open { display: block; }
+    .reader-body { margin-top: 0.8rem; white-space: pre-line; font-size: 0.96rem; }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 0.9rem;
+    }
+
+    .opts { display: grid; gap: 0.55rem; margin-top: 0.75rem; }
+
+    .opt {
+      width: 100%;
+      text-align: left;
+      padding: 0.7rem 0.95rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+
+    .opt:hover:not(:disabled) { border-color: var(--primary); background: var(--blue-soft); }
+    .opt.ok { background: #dcfce7; border-color: var(--ok); color: #14532d; }
+    .opt.err { background: #fee2e2; border-color: var(--err); color: #7f1d1d; }
+
+    .exp {
+      display: none;
+      margin-top: 0.75rem;
+      padding: 0.75rem 0.9rem;
+      border-radius: 9px;
+      background: var(--surface-2);
+      font-size: 0.9rem;
+    }
+
+    .exp.show { display: block; }
+
+    .notice-box {
+      background: var(--purple-soft);
+      border: 1px solid var(--purple);
+      border-radius: var(--radius);
+      padding: 1.1rem;
+      margin-bottom: 1rem;
+      font-size: 0.92rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .field { display: flex; flex-direction: column; gap: 0.3rem; }
+    .field label { font-size: 0.85rem; font-weight: 700; }
+    .field input, .field select, .field textarea {
+      padding: 0.58rem 0.75rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .task-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface-2);
+      margin-bottom: 0.5rem;
+    }
+
+    .task-item.done span { text-decoration: line-through; opacity: 0.65; }
+
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 1.15rem 1rem;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 820px) {
+      .menu-toggle { display: inline-block; }
+      nav { display: none; flex-direction: column; padding-bottom: 0.75rem; }
+      nav.open { display: flex; }
+    }
+
+    @media print {
+      header, .search-bar-box, nav, footer, .btn, .filters { display: none !important; }
+      .reader { display: block !important; border: none; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <div class="brand" onclick="openPage('dashboard')" role="button" tabindex="0">
+        <div class="brand-mark">SD</div>
+        <span>STUDY DOSE</span>
+      </div>
+
+      <div class="class-toggle" role="group" aria-label="ଶ୍ରେଣୀ ବାଛନ୍ତୁ">
+        <button id="btnCls9" class="active" onclick="selectClass('9')">Class 9 — BSE</button>
+        <button id="btnCls10" onclick="selectClass('10')">Class 10 — BSE</button>
+      </div>
+
+      <div class="top-actions">
+        <button class="btn btn-outline" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+        <button class="btn btn-primary" onclick="openPage('account')" id="authNavBtn">👤 Login / Profile</button>
+        <button class="menu-toggle" onclick="toggleNav()" aria-label="ମେନୁ">☰</button>
+      </div>
+    </div>
+
+    <nav id="mainNav">
+      <button class="nav-btn active" data-page="dashboard" onclick="openPage('dashboard')">ଡ୍ୟାଶବୋର୍ଡ</button>
+      <button class="nav-btn" data-page="notes" onclick="openPage('notes')">ନୋଟ୍ସ (Notes)</button>
+      <button class="nav-btn" data-page="mcq" onclick="openPage('mcq')">MCQ ଅଭ୍ୟାସ</button>
+      <button class="nav-btn" data-page="quiz" onclick="openPage('quiz')">କୁଇଜ୍ (Quiz)</button>
+      <button class="nav-btn" data-page="mock" onclick="openPage('mock')">ମକ୍ ଟେଷ୍ଟ</button>
+      <button class="nav-btn" data-page="pyq" onclick="openPage('pyq')">ବିଗତ ବର୍ଷ ପ୍ରଶ୍ନପତ୍ର</button>
+      <button class="nav-btn" data-page="planner" onclick="openPage('planner')">ଷ୍ଟଡି ପ୍ଲାନର୍</button>
+      <button class="nav-btn" data-page="library" onclick="openPage('library')">ଡିଜିଟାଲ୍ ଲାଇବ୍ରେରୀ</button>
+      <button class="nav-btn" data-page="saved" onclick="openPage('saved')">ସଂରକ୍ଷିତ (Saved)</button>
+      <button class="nav-btn" data-page="admin" onclick="openPage('admin')">Admin</button>
+    </nav>
+  </header>
+
+  <div class="search-bar-box">
+    <input
+      type="search"
+      id="globalSearch"
+      class="search-input"
+      placeholder="ବିଷୟ, ଅଧ୍ୟାୟ, ନୋଟ୍ସ କିମ୍ବା MCQ ଖୋଜନ୍ତୁ (ଉଦାହରଣ: ଗତି, ଦ୍ୱିଘାତ, Science)..."
+      oninput="runSearch(this.value)"
+    />
+    <div id="searchResults" class="grid" style="margin-top:0.85rem;"></div>
+  </div>
+
+  <main>
+    <!-- DASHBOARD -->
+    <section id="page-dashboard" class="page active">
+      <div class="hero">
+        <div>
+          <span class="tag" style="background:rgba(255,255,255,0.22);color:#fff;margin-bottom:0.4rem;">
+            BSE Odisha • <span id="heroClassLabel">Class 9</span>
+          </span>
+          <h1 id="heroWelcome">ସ୍ୱାଗତମ୍ STUDY DOSE — Class 9</h1>
+          <p id="heroQuote">ଆଜିର ଲକ୍ଷ୍ୟ: ଅନ୍ତତଃ ଗୋଟିଏ ଅଧ୍ୟାୟର ନୋଟ୍ସ ପଢ଼ନ୍ତୁ ଏବଂ MCQ ଅଭ୍ୟାସ କରନ୍ତୁ। ନିୟମିତ ଅଭ୍ୟାସ ହିଁ ସଫଳତାର ଚାବିକାଠି।</p>
+        </div>
+        <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+          <button class="btn btn-light" onclick="openPage('notes')">ନୋଟ୍ସ ପଢ଼ନ୍ତୁ</button>
+          <button class="btn btn-purple" onclick="openPage('quiz')">କୁଇଜ୍ ଆରମ୍ଭ କରନ୍ତୁ</button>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-label">ବତ୍ତମାନ ଶ୍ରେଣୀ</div>
+          <div class="stat-val" id="stClass">Class 9</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">ସମାପ୍ତ ଅଧ୍ୟାୟ</div>
+          <div class="stat-val" id="stCompleted">0 / 0</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">ଶ୍ରେଷ୍ଠ କୁଇଜ୍ ସ୍କୋର</div>
+          <div class="stat-val" id="stBestScore">0%</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">ସଂରକ୍ଷିତ ନୋଟ୍ସ</div>
+          <div class="stat-val" id="stBookmarks">0</div>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <div>
+          <h2>ବିଷୟସୂଚୀ (<span class="cls-text">Class 9</span>)</h2>
+          <p>BSE Odisha ପାଠ୍ୟକ୍ରମ ଅନୁଯାୟୀ ପ୍ରତ୍ୟେକ ବିଷୟର ଅଧ୍ୟାୟ ଓ ଅଭ୍ୟାସ</p>
+        </div>
+      </div>
+      <div class="grid" id="subjectGrid"></div>
+    </section>
+
+    <!-- NOTES -->
+    <section id="page-notes" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>ଅଧ୍ୟାୟଭିତ୍ତିକ ନୋଟ୍ସ — <span class="cls-text">Class 9</span></h2>
+          <p>ବିଷୟ ବାଛନ୍ତୁ, ନୋଟ୍ସ ପଢ଼ନ୍ତୁ, bookmark କରନ୍ତୁ କିମ୍ବା print କରନ୍ତୁ</p>
+        </div>
+      </div>
+      <div class="filters" id="noteFilters"></div>
+      <div class="grid" id="notesGrid"></div>
+
+      <div class="reader" id="noteReader">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;flex-wrap:wrap;">
+          <div>
+            <span class="tag" id="readerSub"></span>
+            <h3 id="readerTitle" style="margin-top:0.35rem;font-size:1.2rem;"></h3>
+          </div>
+          <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+            <button class="btn btn-purple" id="bookmarkBtn" onclick="toggleBookmarkCurrent()">🔖 Bookmark</button>
+            <button class="btn btn-outline" onclick="window.print()">🖨️ Print</button>
+            <button class="btn btn-outline" onclick="closeNoteReader()">✕ ବନ୍ଦ କରନ୍ତୁ</button>
+          </div>
+        </div>
+        <div class="reader-body" id="readerContent"></div>
+      </div>
+    </section>
+
+    <!-- MCQ -->
+    <section id="page-mcq" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>MCQ ଅଭ୍ୟାସ — <span class="cls-text">Class 9</span></h2>
+          <p>ସଠିକ୍ ବିକଳ୍ପ ବାଛନ୍ତୁ ଏବଂ ତୁରନ୍ତ ବ୍ୟାଖ୍ୟା ଦେଖନ୍ତୁ</p>
+        </div>
+      </div>
+      <div class="filters" id="mcqFilters"></div>
+      <div id="mcqContainer"></div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="page-quiz" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>କୁଇଜ୍ (Quiz) — <span class="cls-text">Class 9</span></h2>
+          <p>ସମୟସୀମା ମଧ୍ୟରେ ପ୍ରଶ୍ନଗୁଡ଼ିକର ଉତ୍ତର ଦିଅନ୍ତୁ</p>
+        </div>
+        <button class="btn btn-outline" onclick="setupTest('quiz')">Reset Quiz</button>
+      </div>
+      <div class="card" style="margin-bottom:1rem;flex-direction:row;align-items:center;">
+        <div><strong>ସମୟ:</strong> <span id="quizTimer">03:00</span></div>
+        <div><strong>ସ୍କୋର:</strong> <span id="quizScore">0</span> / <span id="quizTotal">0</span></div>
+        <button class="btn btn-primary" onclick="gradeTest('quiz')">Submit Quiz</button>
+      </div>
+      <div id="quizBox"></div>
+      <div class="card" id="quizResult" style="display:none;margin-top:0.9rem;"></div>
+    </section>
+
+    <!-- MOCK TEST -->
+    <section id="page-mock" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>ମକ୍ ଟେଷ୍ଟ (Mock Test) — <span class="cls-text">Class 9</span></h2>
+          <p>ପରୀକ୍ଷା ପ୍ରସ୍ତୁତି ପାଇଁ ମକ୍ ଟେଷ୍ଟ</p>
+        </div>
+        <button class="btn btn-outline" onclick="setupTest('mock')">Reset Mock</button>
+      </div>
+      <div class="card" style="margin-bottom:1rem;flex-direction:row;align-items:center;">
+        <div><strong>ସମୟ:</strong> <span id="mockTimer">05:00</span></div>
+        <div><strong>ସ୍କୋର:</strong> <span id="mockScore">0</span> / <span id="mockTotal">0</span></div>
+        <button class="btn btn-purple" onclick="gradeTest('mock')">Submit Mock Test</button>
+      </div>
+      <div id="mockBox"></div>
+      <div class="card" id="mockResult" style="display:none;margin-top:0.9rem;"></div>
+    </section>
+
+    <!-- PREVIOUS YEAR QUESTION PAPERS -->
+    <section id="page-pyq" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>PREVIOUS YEAR QUESTION PAPERS</h2>
+          <p>BSE Odisha Class 10 ବିଗତ ବର୍ଷ ପ୍ରଶ୍ନପତ୍ର ବିଭାଗ</p>
+        </div>
+      </div>
+      <div class="notice-box">
+        <strong>ସୂଚନା:</strong> କୌଣସି କଳ୍ପିତ (fake/generated) ପ୍ରଶ୍ନପତ୍ରକୁ ଅସଲ ବୋର୍ଡ ପ୍ରଶ୍ନପତ୍ର ଭାବେ ଦର୍ଶାଯାଇ ନାହିଁ। ଏହି repository ରେ verified Board PDFs ଯୋଡ଼ିବା ପରେ ଏଠାରେ ତୁରନ୍ତ PDF view ଓ download ସକ୍ରିୟ କରାଯାଇପାରିବ।
+      </div>
+      <div class="grid" id="pyqGrid"></div>
+    </section>
+
+    <!-- STUDY PLANNER -->
+    <section id="page-planner" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>ଷ୍ଟଡି ପ୍ଲାନର୍ — <span class="cls-text">Class 9</span></h2>
+          <p>ଅଧ୍ୟାୟ ସମାପ୍ତି ଟ୍ରାକ୍ କରନ୍ତୁ ଏବଂ ଦୈନିକ ଲକ୍ଷ୍ୟ ଯୋଡ଼ନ୍ତୁ</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.15rem;">
+        <h3>ଦୈନିକ କାର୍ଯ୍ୟ ତାଲିକା (Daily Task Checklist)</h3>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.5rem;">
+          <input type="text" id="newTaskInput" placeholder="ନୂଆ study target ଲେଖନ୍ତୁ..." style="flex:1;min-width:200px;padding:0.55rem 0.75rem;border-radius:9px;border:1px solid var(--border);background:var(--surface);color:var(--text);" />
+          <button class="btn btn-primary" onclick="addTask()">+ ଯୋଡ଼ନ୍ତୁ</button>
+        </div>
+        <div id="taskList" style="margin-top:0.75rem;"></div>
+      </div>
+
+      <div class="card">
+        <h3>ଅଧ୍ୟାୟ ସମାପ୍ତି ଟ୍ରାକର୍ (Chapter Completion)</h3>
+        <div id="chapterTracker" style="margin-top:0.65rem;"></div>
+      </div>
+    </section>
+
+    <!-- DIGITAL LIBRARY -->
+    <section id="page-library" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>ଡିଜିଟାଲ୍ ଲାଇବ୍ରେରୀ — <span class="cls-text">Class 9</span></h2>
+          <p>ନୋଟ୍ସ, ସୂତ୍ର (Formulas) ଏବଂ ରିଭିଜନ୍ ସାମଗ୍ରୀ</p>
+        </div>
+      </div>
+      <div class="grid" id="libraryGrid"></div>
+    </section>
+
+    <!-- SAVED -->
+    <section id="page-saved" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>ସଂରକ୍ଷିତ ନୋଟ୍ସ (Bookmarked Notes)</h2>
+          <p>ଆପଣ bookmark କରିଥିବା ନୋଟ୍ସଗୁଡ଼ିକ ଏଠାରେ ଦେଖନ୍ତୁ</p>
+        </div>
+      </div>
+      <div class="grid" id="savedGrid"></div>
+    </section>
+
+    <!-- STUDENT ACCOUNT -->
+    <section id="page-account" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>ଛାତ୍ର/ଛାତ୍ରୀ ଆକାଉଣ୍ଟ୍ (Student Account)</h2>
+          <p>Firebase Authentication ସହିତ ସଂଯୋଗ ପାଇଁ ପ୍ରସ୍ତୁତ</p>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <strong>ନିରାପତ୍ତା ନୀତି:</strong> Password କେବେ localStorage କିମ୍ବା code ଭିତରେ plain-text ଭାବେ ରଖାଯାଏ ନାହିଁ। Production ରେ Firebase Auth ବ୍ୟବହାର କରନ୍ତୁ।
+      </div>
+
+      <div class="card" style="margin-bottom:1rem;">
+        <h3 id="profileStatus">Guest Student (Logged Out)</h3>
+        <div class="form-grid" style="margin-top:0.65rem;">
+          <div class="field">
+            <label for="studentNameInput">ଛାତ୍ର/ଛାତ୍ରୀଙ୍କ ନାମ</label>
+            <input type="text" id="studentNameInput" placeholder="ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ" />
+          </div>
+          <div class="field">
+            <label for="studentEmailInput">Email</label>
+            <input type="email" id="studentEmailInput" placeholder="student@example.com" />
+          </div>
+          <div class="field">
+            <label for="studentPassInput">Password</label>
+            <input type="password" id="studentPassInput" placeholder="••••••••" />
+          </div>
+        </div>
+        <div style="display:flex;gap:0.55rem;flex-wrap:wrap;margin-top:0.85rem;">
+          <button class="btn btn-primary" onclick="handleLogin()">Login / Save Profile</button>
+          <button class="btn btn-outline" onclick="handleLogout()">Logout</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADMIN -->
+    <section id="page-admin" class="page">
+      <div class="sec-head">
+        <div>
+          <h2>Admin Content Manager</h2>
+          <p>ନୂଆ ନୋଟ୍ସ କିମ୍ବା MCQ ଯୋଡ଼ନ୍ତୁ (Role-based Firebase Auth rules ସହିତ ବ୍ୟବହାର କରନ୍ତୁ)</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>ନୂଆ Note ଯୋଡ଼ନ୍ତୁ</h3>
+        <div class="form-grid" style="margin-top:0.65rem;">
+          <div class="field">
+            <label for="admClass">ଶ୍ରେଣୀ</label>
+            <select id="admClass">
+              <option value="9">Class 9</option>
+              <option value="10">Class 10</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="admSub">ବିଷୟ</label>
+            <input type="text" id="admSub" placeholder="ଉଦାହରଣ: Science" />
+          </div>
+          <div class="field">
+            <label for="admTitle">ଅଧ୍ୟାୟ / ଶୀର୍ଷକ</label>
+            <input type="text" id="admTitle" placeholder="ନୋଟ୍ସ ଶୀର୍ଷକ" />
+          </div>
+        </div>
+        <div class="field" style="margin-top:0.65rem;">
+          <label for="admBody">ବିସ୍ତୃତ ନୋଟ୍ସ (ଓଡ଼ିଆରେ)</label>
+          <textarea id="admBody" rows="4" placeholder="ମୁଖ୍ୟ ପଏଣ୍ଟ୍, ସଂଜ୍ଞା ଓ ସୂତ୍ର ଲେଖନ୍ତୁ..."></textarea>
+        </div>
+        <div style="margin-top:0.75rem;">
+          <button class="btn btn-purple" onclick="addAdminNote()">Note ପ୍ରକାଶ କରନ୍ତୁ</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    STUDY DOSE • Odisha BSE (Class 9 & 10) • GitHub Pages Compatible
+  </footer>
+
+  <script>
+    // Firebase Free Tier Config placeholder (replace with your project values)
+    const FIREBASE_CONFIG = {
+      apiKey: "",
+      authDomain: "",
+      projectId: ""
+    };
+
+    const BSE_DATA = {
+      "9": {
+        label: "Class 9",
+        subjects: [
+          { name: "Odia (ସାହିତ୍ୟ ଓ ବ୍ୟାକରଣ)", chapters: 6 },
+          { name: "English", chapters: 6 },
+          { name: "Mathematics (ଗଣିତ)", chapters: 8 },
+          { name: "Science (ଭୌତିକ ଓ ଜୀବ ବିଜ୍ଞାନ)", chapters: 8 },
+          { name: "Social Science (ଇତିହାସ, ଭୂଗୋଳ, ରାଜନୀତି, ଅର୍ଥନୀତି)", chapters: 6 },
+          { name: "Sanskrit / Hindi", chapters: 5 }
+        ],
+        notes: [
+          {
+            id: "n9-1",
+            subject: "Science",
+            chapter: "ଗତି (Motion)",
+            title: "ଗତି (Motion) — ମୌଳିକ ଧାରଣା ଓ ସୂତ୍ର",
+            summary: "ଦୂରତା, ସ୍ଥାନାନ୍ତର, ବେଗ, ତ୍ୱରଣ ଏବଂ ଗତିର ସମୀକରଣ।",
+            body:
+              "୧. ଦୂରତା (Distance): ଏକ ବସ୍ତୁ ଅତିକ୍ରମ କରିଥିବା ପଥର ସମୁଦାୟ ଦୈର୍ଘ୍ୟ।\n" +
+              "୨. ସ୍ଥାନାନ୍ତର (Displacement): ପ୍ରାରମ୍ଭିକ ଓ ଅନ୍ତିମ ସ୍ଥାନ ମଧ୍ୟରେ ସର୍ବନିମ୍ନ ସରଳରୈଖିକ ଦୂରତା।\n" +
+              "୩. ତ୍ୱରଣ (Acceleration): ସମୟ ସହିତ ବେଗ ପରିବର୍ତ୍ତନର ହାର। a = (v - u) / t\n" +
+              "୪. ମୁଖ୍ୟ ସୂତ୍ର: v = u + at,  s = ut + (1/2)at²,  v² - u² = 2as"
+          },
+          {
+            id: "n9-2",
+            subject: "Mathematics",
+            chapter: "ବାସ୍ତବ ସଂଖ୍ୟା ଓ ବୀଜଗାଣିତିକ ଅଭେଦ",
+            summary: "ପରିମେୟ, ଅପରିମେୟ ସଂଖ୍ୟା ଏବଂ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସୂତ୍ର।",
+            body:
+              "୧. (a + b)² = a² + 2ab + b²\n" +
+              "୨. (a - b)² = a² - 2ab + b²\n" +
+              "୩. a² - b² = (a - b)(a + b)"
+          },
+          {
+            id: "n9-3",
+            subject: "Odia",
+            chapter: "ଓଡ଼ିଆ ସାହିତ୍ୟ ଓ ବ୍ୟାକରଣ",
+            title: "ଶବ୍ଦ, ପଦ ଓ ବାକ୍ୟର ମୌଳିକ ନିୟମ",
+            summary: "ପରୀକ୍ଷା ପାଇଁ ଦରକାରୀ ବ୍ୟାକରଣ ପଏଣ୍ଟ୍।",
+            body:
+              "୧. ଅର୍ଥବୋଧକ ବର୍ଣ୍ଣ ସମଷ୍ଟିକୁ ଶବ୍ଦ କୁହାଯାଏ।\n" +
+              "୨. ବିଭକ୍ତିଯୁକ୍ତ ଶବ୍ଦକୁ ପଦ କୁହାଯାଏ।"
+          }
+        ],
+        mcqs: [
+          {
+            id: "m9-1",
+            subject: "Science",
+            q: "ତ୍ୱରଣର SI ଏକକ କ'ଣ?",
+            options: ["m/s", "m/s²", "N", "kg"],
+            ans: 1,
+            exp: "ବେଗ ପରିବର୍ତ୍ତନ (m/s) କୁ ସମୟ (s) ଦ୍ୱାରା ଭାଗ କଲେ SI ଏକକ m/s² ହୁଏ।"
+          },
+          {
+            id: "m9-2",
+            subject: "Mathematics",
+            q: "(a + b)² ର ସଠିକ୍ ବିସ୍ତାର କ'ଣ?",
+            options: ["a² + b²", "a² - 2ab + b²", "a² + 2ab + b²", "2a + 2b"],
+            ans: 2,
+            exp: "(a + b)² = a² + 2ab + b² ଏକ ମୌଳିକ ବୀଜଗାଣିତିକ ଅଭେଦ।"
+          },
+          {
+            id: "m9-3",
+            subject: "Odia",
+            q: "ବିଭକ୍ତିଯୁକ୍ତ ଶବ୍ଦକୁ କ'ଣ କୁହାଯାଏ?",
+            options: ["ବର୍ଣ୍ଣ", "ପଦ", "ଉପସର୍ଗ", "ପ୍ରତ୍ୟୟ"],
+            ans: 1,
+            exp: "ବାକ୍ୟରେ ବ୍ୟବହୃତ ବିଭକ୍ତିଯୁକ୍ତ ଶବ୍ଦକୁ ପଦ କୁହାଯାଏ।"
+          }
+        ],
+        pyqs: [
+          {
+            year: "BSE Odisha Class 9",
+            subject: "All Subjects",
+            status: "Pending Verification",
+            note: "Verified Board question paper PDFs ଯୋଡ଼ିବା ପରେ ଏଠାରେ ଉପଲବ୍ଧ ହେବ।"
+          }
+        ]
+      },
+      "10": {
+        label: "Class 10",
+        subjects: [
+          { name: "Odia (ସାହିତ୍ୟ ଓ ବ୍ୟାକରଣ)", chapters: 7 },
+          { name: "English", chapters: 7 },
+          { name: "Mathematics (ବୀଜଗଣିତ ଓ ଜ୍ୟାମିତି)", chapters: 9 },
+          { name: "General Science (ଭୌତିକ ଓ ଜୀବ ବିଜ୍ଞାନ)", chapters: 9 },
+          { name: "Social Science", chapters: 7 },
+          { name: "Sanskrit / Hindi", chapters: 6 }
+        ],
+        notes: [
+          {
+            id: "n10-1",
+            subject: "Science",
+            chapter: "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ବିଦ୍ୟୁତ୍",
+            summary: "ସନ୍ତୁଳିତ ରାସାୟନିକ ସମୀକରଣ, ଓମ୍‌ଙ୍କ ନିୟମ ଏବଂ ଲେନ୍‌ସ୍ ସୂତ୍ର।",
+            body:
+              "୧. ଓମ୍‌ଙ୍କ ନିୟମ: ସ୍ଥିର ତାପମାତ୍ରାରେ V = I × R।\n" +
+              "୨. ଲେନ୍‌ସ୍ କ୍ଷମତା (P): P = 1 / f (ଯେତେବେଳେ f ମିଟରରେ ଥାଏ)।"
+          },
+          {
+            id: "n10-2",
+            subject: "Mathematics",
+            chapter: "ଦ୍ୱିଘାତ ସମୀକରଣ ଓ ସମାନ୍ତର ପ୍ରଗତି",
+            summary: "ନିରୂପକ (D) ଏବଂ ସମାନ୍ତର ପ୍ରଗତିର n-ତମ ପଦ।",
+            body:
+              "୧. ax² + bx + c = 0 (a ≠ 0) ପାଇଁ ନିରୂପକ D = b² - 4ac।\n" +
+              "୨. AP ର n-ତମ ପଦ: tₙ = a + (n - 1)d"
+          }
+        ],
+        mcqs: [
+          {
+            id: "m10-1",
+            subject: "Science",
+            q: "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର SI ଏକକ କ'ଣ?",
+            options: ["ଭୋଲ୍ଟ", "ଓମ୍", "ଆମ୍ପିୟର", "ୱାଟ୍"],
+            ans: 2,
+            exp: "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର SI ଏକକ ଆମ୍ପିୟର (A)।"
+          },
+          {
+            id: "m10-2",
+            subject: "Mathematics",
+            q: "ଦ୍ୱିଘାତ ସମୀକରଣ ax² + bx + c = 0 ର ନିରୂପକ (Discriminant) କେତେ?",
+            options: ["b² + 4ac", "b² - 4ac", "2ab", "b - 4ac"],
+            ans: 1,
+            exp: "ନିରୂପକ D = b² - 4ac।"
+          }
+        ],
+        pyqs: [
+          {
+            year: "2025 / 2026 HSC (BSE Odisha)",
+            subject: "Odia, English, Math, Science, SST",
+            status: "Pending Verified PDF Upload",
+            note: "କୌଣସି ନକଲି ପ୍ରଶ୍ନପତ୍ର ନ ରଖି ଏହି ବିଭାଗକୁ Pending ରଖାଯାଇଛି। Verified PDFs ମିଳିଲେ ଏଠାରେ view ଓ download ଲିଙ୍କ୍ ଯୋଡ଼ନ୍ତୁ।"
+          }
+        ]
+      }
+    };
+
+    const store = {
+      cls: "9",
+      page: "dashboard",
+      noteSub: "All",
+      mcqSub: "All",
+      activeNoteId: null,
+      mcqAns: {},
+      quizAns: {},
+      quizDone: false,
+      quizSec: 180,
+      quizTimer: null,
+      mockAns: {},
+      mockDone: false,
+      mockSec: 300,
+      mockTimer: null,
+      bestScore: 0,
+      bookmarks: [],
+      completedChapters: {},
+      tasks: [
+        { id: 1, text: "ଆଜିର ଅଧ୍ୟାୟର ନୋଟ୍ସ ପଢ଼ନ୍ତୁ", done: false },
+        { id: 2, text: "ଅନ୍ତତଃ ୫ଟି MCQ ଅଭ୍ୟାସ କରନ୍ତୁ", done: false }
+      ],
+      student: null
+    };
+
+    function loadState() {
+      try {
+        const raw = JSON.parse(localStorage.getItem("studyDoseBseState") || "{}");
+        if (raw.cls === "9" || raw.cls === "10") store.cls = raw.cls;
+        if (typeof raw.bestScore === "number") store.bestScore = raw.bestScore;
+        if (Array.isArray(raw.bookmarks)) store.bookmarks = raw.bookmarks;
+        if (raw.completedChapters && typeof raw.completedChapters === "object") store.completedChapters = raw.completedChapters;
+        if (Array.isArray(raw.tasks) && raw.tasks.length) store.tasks = raw.tasks;
+        if (raw.student && raw.student.name) store.student = raw.student;
+      } catch (_) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem("studyDoseBseState", JSON.stringify({
+          cls: store.cls,
+          bestScore: store.bestScore,
+          bookmarks: store.bookmarks,
+          completedChapters: store.completedChapters,
+          tasks: store.tasks,
+          student: store.student
+        }));
+      } catch (_) {}
+    }
+
+    function selectClass(c) {
+      store.cls = c;
+      store.noteSub = "All";
+      store.mcqSub = "All";
+      store.mcqAns = {};
+      document.getElementById("btnCls9").classList.toggle("active", c === "9");
+      document.getElementById("btnCls10").classList.toggle("active", c === "10");
+      closeNoteReader();
+      saveState();
+      renderAll();
+    }
+
+    function openPage(pageName) {
+      store.page = pageName;
+      document.querySelectorAll(".page").forEach((p) => p.classList.toggle("active", p.id === "page-" + pageName));
+      document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.page === pageName));
+      document.getElementById("mainNav").classList.remove("open");
+
+      if (pageName === "quiz" && !store.quizTimer && !store.quizDone) setupTest("quiz");
+      if (pageName === "mock" && !store.mockTimer && !store.mockDone) setupTest("mock");
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleNav() {
+      document.getElementById("mainNav").classList.toggle("open");
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+      document.getElementById("themeBtn").textContent = document.body.classList.contains("dark") ? "☀️ Light" : "🌙 Dark";
+    }
+
+    function renderDashboard() {
+      const d = BSE_DATA[store.cls];
+      document.querySelectorAll(".cls-text").forEach((el) => (el.textContent = d.label));
+      document.getElementById("heroClassLabel").textContent = d.label;
+      document.getElementById("heroWelcome").textContent = store.student
+        ? `ସ୍ୱାଗତମ୍ ${store.student.name} — ${d.label}`
+        : `ସ୍ୱାଗତମ୍ STUDY DOSE — ${d.label}`;
+      document.getElementById("stClass").textContent = d.label;
+      document.getElementById("stBestScore").textContent = store.bestScore + "%";
+      document.getElementById("stBookmarks").textContent = store.bookmarks.length;
+
+      const totalCh = d.subjects.reduce((acc, s) => acc + s.chapters, 0);
+      const doneCh = Object.keys(store.completedChapters).filter((k) => k.startsWith(store.cls + ":") && store.completedChapters[k]).length;
+      document.getElementById("stCompleted").textContent = `${doneCh} / ${totalCh}`;
+
+      document.getElementById("authNavBtn").textContent = store.student ? `👤 ${store.student.name}` : "👤 Login / Profile";
+      document.getElementById("profileStatus").textContent = store.student
+        ? `Logged in: ${store.student.name} (${store.student.email || "Profile"})`
+        : "Guest Student (Logged Out)";
+
+      document.getElementById("subjectGrid").innerHTML = d.subjects
+        .map((s) => `
+          <div class="card">
+            <div>
+              <span class="tag">${d.label}</span>
+              <h3>${s.name}</h3>
+              <p>ମୋଟ ଅଧ୍ୟାୟ: ${s.chapters}</p>
+            </div>
+            <button class="btn btn-primary" onclick="openPage('notes')">ନୋଟ୍ସ ଦେଖନ୍ତୁ</button>
+          </div>
+        `)
+        .join("");
+    }
+
+    function renderNotes() {
+      const notes = BSE_DATA[store.cls].notes;
+      const subs = ["All", ...new Set(notes.map((n) => n.subject))];
+      document.getElementById("noteFilters").innerHTML = subs
+        .map((s) => `<button class="chip ${store.noteSub === s ? "active" : ""}" onclick="setNoteSub('${s}')">${s === "All" ? "ସବୁ ବିଷୟ" : s}</button>`)
+        .join("");
+
+      const list = store.noteSub === "All" ? notes : notes.filter((n) => n.subject === store.noteSub);
+      document.getElementById("notesGrid").innerHTML = list
+        .map((n) => `
+          <div class="card">
+            <div>
+              <span class="tag purple">${n.subject}</span>
+              <h3>${n.title}</h3>
+              <p>${n.summary}</p>
+            </div>
+            <button class="btn btn-primary" onclick="openNote('${n.id}')">ପଢ଼ନ୍ତୁ</button>
+          </div>
+        `)
+        .join("");
+    }
+
+    function setNoteSub(s) {
+      store.noteSub = s;
+      renderNotes();
+    }
+
+    function openNote(id) {
+      const n = BSE_DATA[store.cls].notes.find((x) => x.id === id);
+      if (!n) return;
+      store.activeNoteId = id;
+      document.getElementById("readerSub").textContent = n.subject;
+      document.getElementById("readerTitle").textContent = n.title;
+      document.getElementById("readerContent").textContent = n.body;
+      updateBookmarkBtn();
+      const r = document.getElementById("noteReader");
+      r.classList.add("open");
+      r.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function closeNoteReader() {
+      store.activeNoteId = null;
+      document.getElementById("noteReader").classList.remove("open");
+    }
+
+    function toggleBookmarkCurrent() {
+      if (!store.activeNoteId) return;
+      const idx = store.bookmarks.indexOf(store.activeNoteId);
+      if (idx >= 0) store.bookmarks.splice(idx, 1);
+      else store.bookmarks.push(store.activeNoteId);
+      saveState();
+      updateBookmarkBtn();
+      renderDashboard();
+      renderSaved();
+    }
+
+    function updateBookmarkBtn() {
+      const isSaved = store.bookmarks.includes(store.activeNoteId);
+      document.getElementById("bookmarkBtn").textContent = isSaved ? "★ Bookmarked" : "🔖 Bookmark";
+    }
+
+    function renderSaved() {
+      const allNotes = [...BSE_DATA["9"].notes, ...BSE_DATA["10"].notes];
+      const savedList = allNotes.filter((n) => store.bookmarks.includes(n.id));
+      const box = document.getElementById("savedGrid");
+      if (!savedList.length) {
+        box.innerHTML = `<div class="card"><p>ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ନୋଟ୍ସ bookmark କରାଯାଇ ନାହିଁ।</p></div>`;
+        return;
+      }
+      box.innerHTML = savedList
+        .map((n) => `
+          <div class="card">
+            <div>
+              <span class="tag">${n.subject}</span>
+              <h3>${n.title}</h3>
+              <p>${n.summary}</p>
+            </div>
+            <button class="btn btn-primary" onclick="openPage('notes'); openNote('${n.id}')">ଖୋଲନ୍ତୁ</button>
+          </div>
+        `)
+        .join("");
+    }
+
+    function renderMcqs() {
+      const mcqs = BSE_DATA[store.cls].mcqs;
+      const subs = ["All", ...new Set(mcqs.map((m) => m.subject))];
+      document.getElementById("mcqFilters").innerHTML = subs
+        .map((s) => `<button class="chip ${store.mcqSub === s ? "active" : ""}" onclick="setMcqSub('${s}')">${s === "All" ? "ସବୁ ବିଷୟ" : s}</button>`)
+        .join("");
+
+      const list = store.mcqSub === "All" ? mcqs : mcqs.filter((m) => m.subject === store.mcqSub);
+      document.getElementById("mcqContainer").innerHTML = list
+        .map((q, i) => {
+          const picked = store.mcqAns[q.id];
+          const done = typeof picked === "number";
+          return `
+            <div class="q-card">
+              <span class="tag">${q.subject}</span>
+              <h3 style="margin-top:0.35rem;font-size:1.02rem;">ପ୍ରଶ୍ନ ${i + 1}: ${q.q}</h3>
+              <div class="opts">
+                ${q.options.map((op, idx) => {
+                  let cls = "opt";
+                  if (done) {
+                    if (idx === q.ans) cls += " ok";
+                    else if (idx === picked) cls += " err";
+                  }
+                  return `<button class="${cls}" ${done ? "disabled" : ""} onclick="pickMcq('${q.id}', ${idx})">${op}</button>`;
+                }).join("")}
+              </div>
+              <div class="exp ${done ? "show" : ""}"><strong>ବ୍ୟାଖ୍ୟା:</strong> ${q.exp}</div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function setMcqSub(s) {
+      store.mcqSub = s;
+      renderMcqs();
+    }
+
+    function pickMcq(id, idx) {
+      store.mcqAns[id] = idx;
+      renderMcqs();
+    }
+
+    function fmtTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, "0");
+      const s = String(sec % 60).padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    function setupTest(type) {
+      const isQuiz = type === "quiz";
+      if (isQuiz) {
+        clearInterval(store.quizTimer);
+        store.quizTimer = null;
+        store.quizAns = {};
+        store.quizDone = false;
+        store.quizSec = 180;
+        document.getElementById("quizResult").style.display = "none";
+        document.getElementById("quizTimer").textContent = fmtTime(store.quizSec);
+        store.quizTimer = setInterval(() => {
+          store.quizSec--;
+          document.getElementById("quizTimer").textContent = fmtTime(store.quizSec);
+          if (store.quizSec <= 0) gradeTest("quiz");
+        }, 1000);
+      } else {
+        clearInterval(store.mockTimer);
+        store.mockTimer = null;
+        store.mockAns = {};
+        store.mockDone = false;
+        store.mockSec = 300;
+        document.getElementById("mockResult").style.display = "none";
+        document.getElementById("mockTimer").textContent = fmtTime(store.mockSec);
+        store.mockTimer = setInterval(() => {
+          store.mockSec--;
+          document.getElementById("mockTimer").textContent = fmtTime(store.mockSec);
+          if (store.mockSec <= 0) gradeTest("mock");
+        }, 1000);
+      }
+      renderTest(type);
+    }
+
+    function renderTest(type) {
+      const qs = BSE_DATA[store.cls].mcqs;
+      const isQuiz = type === "quiz";
+      const ansMap = isQuiz ? store.quizAns : store.mockAns;
+      const done = isQuiz ? store.quizDone : store.mockDone;
+      const box = document.getElementById(isQuiz ? "quizBox" : "mockBox");
+
+      box.innerHTML = qs.map((q, i) => {
+        const sel = ansMap[q.id];
+        return `
+          <div class="q-card">
+            <span class="tag purple">${q.subject}</span>
+            <h3 style="margin-top:0.35rem;font-size:1rem;">${i + 1}. ${q.q}</h3>
+            <div class="opts">
+              ${q.options.map((op, idx) => {
+                let cls = "opt";
+                if (done) {
+                  if (idx === q.ans) cls += " ok";
+                  else if (idx === sel) cls += " err";
+                } else if (sel === idx) cls += " ok";
+                return `<button class="${cls}" ${done ? "disabled" : ""} onclick="pickTest('${type}', '${q.id}', ${idx})">${op}</button>`;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      let sc = 0;
+      qs.forEach((q) => { if (ansMap[q.id] === q.ans) sc++; });
+      document.getElementById(isQuiz ? "quizScore" : "mockScore").textContent = sc;
+      document.getElementById(isQuiz ? "quizTotal" : "mockTotal").textContent = qs.length;
+    }
+
+    function pickTest(type, qid, idx) {
+      if (type === "quiz") {
+        if (store.quizDone) return;
+        store.quizAns[qid] = idx;
+      } else {
+        if (store.mockDone) return;
+        store.mockAns[qid] = idx;
+      }
+      renderTest(type);
+    }
+
+    function gradeTest(type) {
+      const qs = BSE_DATA[store.cls].mcqs;
+      const isQuiz = type === "quiz";
+      const ansMap = isQuiz ? store.quizAns : store.mockAns;
+
+      if (isQuiz) {
+        if (store.quizDone) return;
+        clearInterval(store.quizTimer);
+        store.quizTimer = null;
+        store.quizDone = true;
+      } else {
+        if (store.mockDone) return;
+        clearInterval(store.mockTimer);
+        store.mockTimer = null;
+        store.mockDone = true;
+      }
+
+      renderTest(type);
+      let right = 0;
+      qs.forEach((q) => { if (ansMap[q.id] === q.ans) right++; });
+      const pct = qs.length ? Math.round((right / qs.length) * 100) : 0;
+      if (pct > store.bestScore) store.bestScore = pct;
+      saveState();
+      renderDashboard();
+
+      const res = document.getElementById(isQuiz ? "quizResult" : "mockResult");
+      res.style.display = "block";
+      res.innerHTML = `<h3>ଫଳାଫଳ (Result)</h3><p style="margin-top:0.35rem;"><strong>ସ୍କୋର: ${right} / ${qs.length} (${pct}%)</strong></p>`;
+    }
+
+    function renderPyqs() {
+      const papers = BSE_DATA[store.cls].pyqs;
+      document.getElementById("pyqGrid").innerHTML = papers
+        .map((p) => `
+          <div class="card">
+            <div>
+              <span class="tag purple">${p.status}</span>
+              <h3>${p.year}</h3>
+              <p><strong>ବିଷୟ:</strong> ${p.subject}</p>
+              <p style="margin-top:0.3rem;">${p.note}</p>
+            </div>
+          </div>
+        `)
+        .join("");
+    }
+
+    function renderPlanner() {
+      const tBox = document.getElementById("taskList");
+      tBox.innerHTML = store.tasks
+        .map((t) => `
+          <div class="task-item ${t.done ? "done" : ""}">
+            <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;">
+              <input type="checkbox" ${t.done ? "checked" : ""} onchange="toggleTask(${t.id})" />
+              <span>${t.text}</span>
+            </label>
+          </div>
+        `)
+        .join("");
+
+      const notes = BSE_DATA[store.cls].notes;
+      document.getElementById("chapterTracker").innerHTML = notes
+        .map((n) => {
+          const key = `${store.cls}:${n.id}`;
+          const checked = !!store.completedChapters[key];
+          return `
+            <div class="task-item ${checked ? "done" : ""}">
+              <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;">
+                <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleChapter('${key}')" />
+                <span>${n.subject} — ${n.chapter}</span>
+              </label>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function addTask() {
+      const inp = document.getElementById("newTaskInput");
+      const val = inp.value.trim();
+      if (!val) return;
+      store.tasks.push({ id: Date.now(), text: val, done: false });
+      inp.value = "";
+      saveState();
+      renderPlanner();
+    }
+
+    function toggleTask(id) {
+      const item = store.tasks.find((t) => t.id === id);
+      if (item) item.done = !item.done;
+      saveState();
+      renderPlanner();
+    }
+
+    function toggleChapter(key) {
+      store.completedChapters[key] = !store.completedChapters[key];
+      saveState();
+      renderPlanner();
+      renderDashboard();
+    }
+
+    function renderLibrary() {
+      const notes = BSE_DATA[store.cls].notes;
+      document.getElementById("libraryGrid").innerHTML = notes
+        .map((n) => `
+          <div class="card">
+            <div>
+              <span class="tag">${n.subject} • Study Material</span>
+              <h3>${n.title}</h3>
+              <p>${n.summary}</p>
+            </div>
+            <button class="btn btn-primary" onclick="openPage('notes'); openNote('${n.id}')">ନୋଟ୍ସ ଖୋଲନ୍ତୁ</button>
+          </div>
+        `)
+        .join("");
+    }
+
+    function runSearch(query) {
+      const q = query.trim().toLowerCase();
+      const box = document.getElementById("searchResults");
+      if (!q) { box.innerHTML = ""; return; }
+      const notes = BSE_DATA[store.cls].notes.filter((n) =>
+        (n.title + " " + n.subject + " " + n.body).toLowerCase().includes(q)
+      );
+      if (!notes.length) {
+        box.innerHTML = `<div class="card"><p>"${query}" ପାଇଁ କୌଣସି ଫଳାଫଳ ମିଳିଲା ନାହିଁ।</p></div>`;
+        return;
+      }
+      box.innerHTML = notes.map((n) => `
+        <div class="card">
+          <div>
+            <span class="tag">${n.subject}</span>
+            <h3>${n.title}</h3>
+          </div>
+          <button class="btn btn-primary" onclick="openPage('notes'); openNote('${n.id}')">ଦେଖନ୍ତୁ</button>
+        </div>
+      `).join("");
+    }
+
+    function handleLogin() {
+      const name = document.getElementById("studentNameInput").value.trim();
+      const email = document.getElementById("studentEmailInput").value.trim();
+      if (!name) return;
+      store.student = { name, email };
+      saveState();
+      renderDashboard();
+    }
+
+    function handleLogout() {
+      store.student = null;
+      saveState();
+      renderDashboard();
+    }
+
+    function addAdminNote() {
+      const cls = document.getElementById("admClass").value;
+      const sub = document.getElementById("admSub").value.trim() || "General";
+      const title = document.getElementById("admTitle").value.trim();
+      const body = document.getElementById("admBody").value.trim();
+      if (!title || !body) return;
+      BSE_DATA[cls].notes.push({
+        id: "adm-" + Date.now(),
+        subject: sub,
+        chapter: title,
+        title,
+        summary: body.slice(0, 80) + "...",
+        body
+      });
+      document.getElementById("admTitle").value = "";
+      document.getElementById("admBody").value = "";
+      if (store.cls === cls) renderNotes();
+      openPage("notes");
+    }
+
+    function renderAll() {
+      renderDashboard();
+      renderNotes();
+      renderMcqs();
+      renderPyqs();
+      renderPlanner();
+      renderLibrary();
+      renderSaved();
+      if (!store.quizDone) renderTest("quiz");
+      if (!store.mockDone) renderTest("mock");
+    }
+
+    loadState();
+    selectClass(store.cls);
+  </script>
+</body>
+</html>
