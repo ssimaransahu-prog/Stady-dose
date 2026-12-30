@@ -1398,6 +1398,166 @@
     // Initialize immediately on load
     loadProgress();
     setClass(state.currentClass);
-  </script>
+  </script><section id="student-dashboard">
+  <h2>🎓 Student Dashboard</h2>
+  <input id="studentName" placeholder="अपना नाम लिखें">
+  <button onclick="loginStudent()">Login</button>
+
+  <div id="welcome"></div>
+
+  <h3>📚 My Study Progress</h3>
+  <label>आज का Study Target</label>
+  <input type="text" id="target" placeholder="आज का लक्ष्य">
+  <button onclick="saveTarget()">Save Target</button>
+  <p id="savedTarget"></p>
+</section>
+
+<script>
+function loginStudent() {
+  let name = document.getElementById("studentName").value;
+  if (!name.trim()) {
+    alert("अपना नाम लिखें");
+    return;
+  }
+  localStorage.setItem("studentName", name);
+  document.getElementById("welcome").innerText =
+    "Welcome, " + name + "!";
+}
+
+function saveTarget() {
+  let target = document.getElementById("target").value;
+  localStorage.setItem("studyTarget", target);
+  document.getElementById("savedTarget").innerText =
+    "Today's Target: " + target;
+}
+
+window.onload = function() {
+  let name = localStorage.getItem("studentName");
+  if (name) {
+    document.getElementById("welcome").innerText =
+      "Welcome, " + name + "!";
+  }
+};
+</script><section id="student-dashboard">
+  <h2>🎓 Student Dashboard</h2>
+  <input id="studentName" placeholder="अपना नाम लिखें">
+  <button onclick="loginStudent()">Login</button>
+
+  <div id="welcome"></div>
+
+  <h3>📚 My Study Progress</h3>
+  <label>आज का Study Target</label>
+  <input type="text" id="target" placeholder="आज का लक्ष्य">
+  <button onclick="saveTarget()">Save Target</button>
+  <p id="savedTarget"></p>
+</section>
+
+<script>
+function loginStudent() {
+  let name = document.getElementById("studentName").value;
+  if (!name.trim()) {
+    alert("अपना नाम लिखें");
+    return;
+  }
+  localStorage.setItem("studentName", name);
+  document.getElementById("welcome").innerText =
+    "Welcome, " + name + "!";
+}
+
+function saveTarget() {
+  let target = document.getElementById("target").value;
+  localStorage.setItem("studyTarget", target);
+  document.getElementById("savedTarget").innerText =
+    "Today's Target: " + target;
+}
+
+window.onload = function() {
+  let name = localStorage.getItem("studentName");
+  if (name) {
+    document.getElementById("welcome").innerText =
+      "Welcome, " + name + "!";
+  }
+};<section id="student-dashboard">
+  <h2>🎓 Student Dashboard</h2>
+  <input id="studentName" placeholder="अपना नाम लिखें">
+  <button onclick="loginStudent()">Login</button>
+
+  <div id="welcome"></div>
+
+  <h3>📚 My Study Progress</h3>
+  <label>आज का Study Target</label>
+  <input type="text" id="target" placeholder="आज का लक्ष्य">
+  <button onclick="saveTarget()">Save Target</button>
+  <p id="savedTarget"></p>
+</section>
+
+<script>
+function loginStudent() {
+  let name = document.getElementById("studentName").value;
+  if (!name.trim()) {
+    alert("अपना नाम लिखें");
+    return;
+  }
+  localStorage.setItem("studentName", name);
+  document.getElementById("welcome").innerText =
+    "Welcome, " + name + "!";
+}
+
+function saveTarget() {
+  let target = document.getElementById("target").value;
+  localStorage.setItem("studyTarget", target);
+  document.getElementById("savedTarget").innerText =
+    "Today's Target: " + target;
+}
+<section id="student-dashboard">
+  <h2>🎓 Student Dashboard</h2>
+  <input id="studentName" placeholder="अपना नाम लिखें">
+  <button onclick="loginStudent()">Login</button>
+
+  <div id="welcome"></div>
+
+  <h3>📚 My Study Progress</h3>
+  <label>आज का Study Target</label>
+  <input type="text" id="target" placeholder="आज का लक्ष्य">
+  <button onclick="saveTarget()">Save Target</button>
+  <p id="savedTarget"></p>
+</section>
+
+<script>
+function loginStudent() {
+  let name = document.getElementById("studentName").value;
+  if (!name.trim()) {
+    alert("अपना नाम लिखें");
+    return;
+  }
+  localStorage.setItem("studentName", name);
+  document.getElementById("welcome").innerText =
+    "Welcome, " + name + "!";
+}
+
+function saveTarget() {
+  let target = document.getElementById("target").value;
+  localStorage.setItem("studyTarget", target);
+  document.getElementById("savedTarget").innerText =
+    "Today's Target: " + target;
+}
+
+window.onload = function() {
+  let name = localStorage.getItem("studentName");
+  if (name) {
+    document.getElementById("welcome").innerText =
+      "Welcome, " + name + "!";
+  }
+};
+</script>
+window.onload = function() {
+  let name = localStorage.getItem("studentName");
+  if (name) {
+    document.getElementById("welcome").innerText =
+      "Welcome, " + name + "!";
+  }
+};
+</script>
+</script>
 </body>
 </html>
