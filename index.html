@@ -1,1 +1,63 @@
 
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Dose</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f2f5ff;color:#202544}
+header{background:#5146d8;color:white;padding:25px 18px;text-align:center}
+header h1{margin:0;font-size:30px}
+header p{margin-bottom:0}
+main{padding:20px;max-width:650px;margin:auto}
+h2{font-size:21px}
+.subjects{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.subject{background:white;border-radius:15px;padding:22px 10px;text-align:center;border:1px solid #e3e5f5;cursor:pointer;font-size:17px;font-weight:bold}
+.subject span{display:block;font-size:30px;margin-bottom:10px}
+button{background:#5146d8;color:white;border:0;border-radius:9px;padding:12px 18px;cursor:pointer;margin:5px}
+.card{background:white;border-radius:15px;padding:18px;margin-top:18px}
+footer{text-align:center;color:#777;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>📚 Study Dose</h1>
+<p>Learn Today, Lead Tomorrow!</p>
+</header>
+<main>
+<h2>Welcome to Study Dose 👋</h2>
+<p>Choose your subject</p>
+<div class="subjects">
+<div class="subject" onclick="openSubject('Mathematics')"><span>📐</span>Mathematics</div>
+<div class="subject" onclick="openSubject('Science')"><span>🔬</span>Science</div>
+<div class="subject" onclick="openSubject('Social Science')"><span>🌍</span>Social Science</div>
+<div class="subject" onclick="openSubject('Odia')"><span>📖</span>Odia</div>
+</div>
+<div class="card" id="content">
+<h2>🎯 Your Learning Journey</h2>
+<p>Choose a subject to start learning.</p>
+</div>
+</main>
+<footer>© 2026 Study Dose | Made for Students ❤️</footer>
+<script>
+function openSubject(subject){
+document.getElementById('content').innerHTML=
+'<h2>📚 '+subject+'</h2>'+
+'<p>Class 10 | Odisha BSE Board</p>'+
+'<button onclick="showInfo(\''+subject+'\',\'Chapters\')">📘 Chapters</button>'+
+'<button onclick="showInfo(\''+subject+'\',\'Notes\')">📝 Notes</button>'+
+'<button onclick="showInfo(\''+subject+'\',\'MCQ Quiz\')">🎯 MCQ Quiz</button>'+
+'<button onclick="showInfo(\''+subject+'\',\'Practice Questions\')">✍️ Practice Questions</button>';
+}
+function showInfo(subject,type){
+document.getElementById('content').innerHTML=
+'<h2>'+subject+' - '+type+'</h2>'+
+'<p>Class 10 Odisha BSE Board</p>'+
+'<p>Study material will be added here.</p>'+
+'<button onclick="openSubject(\''+subject+'\')">⬅ Back</button>';
+}
+</script>
+</body>
+</html>
